@@ -1,0 +1,7 @@
+{
+  "mass_kg": 4, "slope_deg": 8, "rolling_coefficient": 0.05,
+  "wheel_radius_m": 0.05, "speed_m_s": 0.7, "driven_wheels": 2,
+  "motor_to_wheel_ratio": 30, "drive_efficiency": 0.65,
+  "pack_wh": 44.4, "usable_fraction": 0.8, "auxiliary_w": 4,
+  "design_margin": 1.5
+}
